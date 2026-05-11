@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreNode | Soluciones de Cómputo</title>
+    <style>
+        :root {
+            --negro: #0a0a0a;
+            --dorado: #d4af37;
+            --rojo: #b22222;
+            --blanco: #f4f4f4;
+            --gris-oscuro: #1a1a1a;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--negro);
+            color: var(--blanco);
+            line-height: 1.6;
+        }
+
+        /* Navegación */
+        nav {
+            background-color: var(--gris-oscuro);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--dorado);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--dorado);
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            display: flex;
+            align-items: center;
+            gap: 10px; /* Espacio entre imagen y texto */
+        }
+
+        .logo span {
+            color: var(--rojo);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: var(--blanco);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--dorado);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1470');
+            background-size: cover;
+            border-bottom: 5px solid var(--rojo);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: var(--dorado);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background-color: var(--rojo);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.4s;
+            border: 1px solid transparent;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            border: 1px solid var(--dorado);
+            color: var(--dorado);
+        }
+
+        /* Estilos para Imagen al lado del texto */
+        .contenedor-flexible {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px; /* Espacio entre imagen y título */
+            margin-bottom: 15px;
+        }
+
+        .img-chica {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+
+        /* Estilo opcional para que los iconos se vean dorados */
+        .icono-dorado {
+            filter: invert(74%) sepia(50%) saturate(500%) hue-rotate(11deg) brightness(91%) contrast(89%);
+        }
+
+        /* Servicios */
+        .services {
+            padding: 4rem 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--gris-oscuro);
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--dorado);
+        }
+
+        .card p {
+            color: #bbb;
+        }
+
+        footer {
+            background-color: #050505;
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid var(--dorado);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="Logo corenode s.png" alt="Icono CoreNode" class="img-chica">
+            Core<span>Node</span>
+        </div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <h1>Soluciones de Alto Rendimiento</h1>
+        <p>Expertos en reparación de hardware y optimización de software. Llevamos tu tecnología al siguiente nivel.</p>
+        <a href="#servicios" class="btn">Ver Servicios</a>
+    </header>
+
+    <section class="services" id="servicios">
+        
+        <div class="card">
+            <div class="contenedor-flexible">
+                <img src="https://cdn-icons-png.flaticon.com/512/689/689307.png" alt="Hardware" class="img-chica icono-dorado">
+                <h3>Hardware</h3>
+            </div>
+            <p>Diagnóstico, reparación y actualización de componentes físicos en laptops y PCs de escritorio.</p>
+        </div>
+
+        <div class="card">
+            <div class="contenedor-flexible">
+                <img src="https://cdn-icons-png.flaticon.com/512/2092/2092218.png" alt="Software" class="img-chica icono-dorado">
+                <h3>Software</h3>
+            </div>
+            <p>Optimización de sistemas, limpieza de virus y configuración de programas de alto rendimiento.</p>
+        </div>
+
+        <div class="card">
+            <div class="contenedor-flexible">
+                <img src="https://cdn-icons-png.flaticon.com/512/2906/2906206.png" alt="Redes" class="img-chica icono-dorado">
+                <h3>Redes</h3>
+            </div>
+            <p>Configuración de conectividad segura y estable para hogares y oficinas inteligentes.</p>
+        </div>
+
+    </section>
+
+     <section id="contacto" style="padding: 50px 5%; text-align: center; background: #000000;">
+        <h2>¿Necesitas asistencia inmediata?</h2>
+        <p>Nuestro equipo técnico está listo para ayudarte con cualquier problema de cómputo.</p>
+        <p>📧 gabrielurbina052009@gmail.com | 📞 +57 319 6567524</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CoreNode Technology Solutions. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
